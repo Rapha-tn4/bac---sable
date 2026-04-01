@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Modak&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+h1{
+    font-family: "Modak", system-ui;
+    font-size: 100px;
+    font-weight: 400;
+    color:black;
+    
+}
+
+h2{
+    font-family: "Nunito", sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+}
+
+
+.text-center{
+    text-align: center;
+}
+
+
+.btn{
+    text-decoration: none;
+    background-color: aqua;
+    border-radius: 15px;
+    color: black;
+    padding: 9px 18px;
+    display: inline-block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
