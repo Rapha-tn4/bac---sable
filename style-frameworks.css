@@ -1,0 +1,146 @@
+
+
+
+
+
+*{
+    margin:0; /*pas de marges par défaut*/
+    padding:0; 
+    box-sizing: border-box;
+
+    
+}
+
+
+
+/*texte*/
+
+.decoration-none{
+    text-decoration: none; /* retirer la ligne sous le texte */
+}
+
+
+.list-type-none{
+    list-style-type: none; /*retirer la puces des listes */
+}
+
+
+.bold{
+    font-weight: 800; /*mettre en gras */
+}
+
+.text-center{
+    text-align: center;
+}
+
+.uppercase{
+    text-transform: uppercase; /* MAJ*/
+}
+
+
+/*largeurs*/
+
+.w-100{
+    width: 100%;
+}
+
+
+.w-50{
+    width: 50%;
+}
+
+
+
+.w-48{
+    width: 48%;
+}
+
+
+
+.w-30{
+    width: 30%;
+}
+
+
+
+/*flex Box*/
+
+.flex{
+    flex-wrap: wrap;
+    display: flex;
+}
+
+.space-between{
+    align-items: center;
+}
+
+
+.justify-center{
+    justify-content: center;
+}
+
+
+.gap-8{
+    gap: 8px;
+}
+
+
+.gap-16{
+    gap: 16px;
+}
+
+
+.gap-32{
+    gap: 32px;
+}
+
+
+
+/*margin et padding*/
+
+.mt-16{
+    margin-bottom: 16px;
+}
+
+
+
+.mt-32{
+    margin-bottom: 32px;
+}
+
+
+.mt-16{
+    margin-top: 16px;
+}
+
+
+.mt-32{
+    margin-top: 32px;
+}
+
+.pt-16{
+    padding: 16px;
+}
+
+.pt-128{
+    padding-top: 128px;
+}
+
+
+/*conteneur*/
+
+.container-1200{
+    max-width: 1200px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.bg-green{
+    background-color: green;
+}
+
+
+
+
